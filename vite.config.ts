@@ -3,11 +3,7 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 
 export default defineConfig(({ mode }) => ({
-  base: "/urban-RnB/",
-  server: {
-    host: "::",
-    port: 8080,
-  },
+  base: mode === "production" ? "/Urban_Road-Bridges/" : "/",
   plugins: [react()],
   resolve: {
     alias: {
